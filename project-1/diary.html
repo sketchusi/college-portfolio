@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Practical diary | Kyle Jackson</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261119g">
+<script src="/settings.js?v=2"></script>
+</head>
+<body data-player="project:bhm">
+
+<header class="topbar">
+  <div class="brand" style="display:flex;align-items:center;gap:12px">
+    <a href="/settings" class="cog" aria-label="Settings" title="Settings" style="display:flex;align-items:center;color:#f2e4cc;line-height:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg></a>
+    <a href="/" class="wordmark"><span>Kyle Jackson</span></a>
+  </div>
+  <nav class="nav">
+    <a href="/">Home</a>
+    <a href="/project-1/">Overview</a>
+    <a href="/project-1/research">Black history research</a>
+    <a href="/project-1/diary" class="current" aria-current="page">Practical diary</a>
+    <a href="/project-1/evaluation">Evaluation</a>
+  </nav>
+</header>
+
+<div class="page-head">
+  <div class="page-head-inner">
+    <span class="hero-eyebrow">Page 3</span>
+    <h1>Practical diary</h1>
+    <p>Pictures and notes from the music I have been making: my hip-hop drumbeat, five production sessions in Logic Pro, and my final track.</p>
+  </div>
+</div>
+
+<main>
+  <section id="process">
+    <h2>My Hip Hop Inspired Drumbeat</h2>
+    <p style="color:#5a4230;line-height:1.6;margin-bottom:20px;max-width:52ch;">Below is my Hip Hop inspired drumbeat, made in FL Studio. I use both FL Studio and Logic Pro; screenshots of my Logic Pro sessions are in the <a href="#screenshots" style="color:var(--accent)">In the DAW</a> section further down.</p>
+
+    <div class="audio-row">
+      <div class="player" id="beatPlayer">
+        <button class="play-btn" id="playBtn" aria-label="Play">
+          <svg id="playIcon" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.5v13l11-6.5z"/></svg>
+        </button>
+        <div class="player-track" id="playerTrack"><div class="player-fill" id="playerFill"></div></div>
+        <span class="player-time" id="playerTime">0:00 / 0:02</span>
+      </div>
+      <audio id="beatAudio" src="work/drum-beat.wav" preload="metadata" style="display:none"></audio>
+      <span class="bpm">98 BPM</span>
+    </div>
+    <p class="beat-caption">Press play — the grid below tracks the audio in real time.</p>
+
+    <div class="step-grid">
+      <div class="step-ruler grid-tpl">
+        <span></span>
+        <span style="grid-column:span 4">Beat 1</span>
+        <span></span>
+        <span style="grid-column:span 4">Beat 2</span>
+        <span></span>
+        <span style="grid-column:span 4">Beat 3</span>
+        <span></span>
+        <span style="grid-column:span 4">Beat 4</span>
+      </div>
+
+      <div class="step-row grid-tpl" data-row="Kick">
+        <span class="label">Kick</span>
+        <span class="cell on"></span><span class="cell"></span><span class="cell"></span><span class="cell on"></span><span></span>
+        <span class="cell"></span><span class="cell on"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell on"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell on"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span>
+      </div>
+      <div class="step-row grid-tpl" data-row="Clap">
+        <span class="label">Clap</span>
+        <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span>
+      </div>
+      <div class="step-row grid-tpl" data-row="Hi-Hat">
+        <span class="label">Hi-Hat</span>
+        <span class="cell on"></span><span class="cell"></span><span class="cell on"></span><span class="cell"></span><span></span>
+        <span class="cell on"></span><span class="cell"></span><span class="cell on"></span><span class="cell"></span><span></span>
+        <span class="cell on"></span><span class="cell"></span><span class="cell on"></span><span class="cell"></span><span></span>
+        <span class="cell on"></span><span class="cell"></span><span class="cell on"></span><span class="cell"></span>
+      </div>
+      <div class="step-row grid-tpl" data-row="Snare">
+        <span class="label">Snare</span>
+        <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell on"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span>
+      </div>
+      <div class="step-row grid-tpl" data-row="Rim">
+        <span class="label">Rim</span>
+        <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell on"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span><span></span>
+        <span class="cell"></span><span class="cell"></span><span class="cell on"></span><span class="cell"></span>
+      </div>
+    </div>
+
+    <h2>The pipeline</h2>
+    <div class="chain">
+      <div class="stage">
+        <div class="stage-num">01</div>
+        <div class="stage-name">How was the drumbeat made</div>
+        <div class="stage-desc">Used some simple kicks at 98 BPM then added some hi hats, then a snare then two rims</div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">02</div>
+        <div class="stage-name">What techonology was used</div>
+        <div class="stage-desc">Just used a computer on the DAW FL Studio</div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">03</div>
+        <div class="stage-name">How does this link to Hip Hop</div>
+        <div class="stage-desc">It links to hip-hop through its syncopated kick, strong snare/clap backbeat, and rhythmic hi-hats, which create the characteristic hip-hop groove.</div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">DAW</div>
+        <div class="stage-name">Digital Audio Workstation</div>
+        <div class="stage-desc">FL Studio for this drumbeat; Logic Pro for the sessions below</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <h2>In the DAW — Production Screenshots</h2>
+    <p class="intro">I produce in a mix of two DAWs: the drumbeat above was made in FL Studio, and these screenshots come from five working sessions in Logic Pro between 7 and 24 September. Together they show the whole process behind the project: programming drums step by step, choosing and shaping synth sounds, sampling, and arranging parts into a track. Click any screenshot to see it full size.</p>
+
+    <!-- ===================== Session 1 ===================== -->
+    <div class="session">
+      <div class="session-head"><h3>Session 1 — Drum Sequencing</h3><span class="when">7 September · 91 BPM · 4/4</span></div>
+      <p>My first session was about learning how drum patterns are built in a DAW: a Roland TR-808 drum machine, a synth part and a bass loop, and the tools Logic Pro gives you to write, edit and play notes.</p>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.28.57.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.28.57.png" alt="Logic Pro project DrumSequencing: tracks area with a Roland TR-808 pattern above the Piano Roll editor" width="1920" height="1080"></button>
+        <figcaption>
+          <div class="cap-title">1. The full session: tracks area and Piano Roll</div>
+          <div class="cap-body">
+            <p>The top half is the <b>tracks area</b>, the timeline of the song, measured in bars. There are three tracks: <b>Rock Legend</b> (a software-instrument synth), <b>Roland TR-808</b> (the drum machine) and <b>Needle Drop Bitcrush Bass 03</b> (a bass loop, with its chords, Am and F#aug, labelled under it). The yellow strip over bars 15–23 is the <b>cycle region</b>, so Logic loops that section while I work on it.</p>
+            <p>The bottom half is the <b>Piano Roll</b> for the selected green 808 region. With a drum machine, every row is a different drum instead of a piano note. <b>Kick 1</b> sits on C1 (the orange notes along the bottom), the <b>hi-hats</b> are the dense green row near the top, and the two longer notes on the <b>Clap</b> row land at bars 17 and 21.</p>
+            <ul>
+              <li><b>Time Quantize 1/16</b> snaps notes to the nearest sixteenth note, so hits land exactly on the grid.</li>
+              <li><b>Strength 100</b> means notes are moved fully onto the grid. Lower values keep some human looseness.</li>
+              <li><b>Swing 50</b> is straight timing (no swing). Pushing it higher delays every second 16th note, which gives the "bounce" heard in a lot of hip-hop.</li>
+              <li><b>Velocity 48</b> is how hard the selected notes are hit. Lower velocity makes softer, quieter hits.</li>
+            </ul>
+          </div>
+          <div class="why">Why it matters: it shows the drums as MIDI notes, not audio, so every hit can still be moved, re-timed or made louder or softer after it's written.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.29.06.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.29.06.png" alt="Close-up of the arrangement: purple and green Roland TR-808 regions and blue bass loop regions" width="967" height="401"></button>
+        <figcaption>
+          <div class="cap-title">2. The arrangement up close</div>
+          <div class="cap-body">
+            <p>Each coloured block is a <b>region</b>, one section of a part. The purple TR-808 regions (bars 5–11) hold my earlier drum pattern, and the green one (bars 15–23) is the new pattern I'm writing. The small white dashes inside each region are a preview of its notes, so you can see where the pattern gets busier. The blue regions are the audio bass loop, repeated so it lines up with the drums. The chord names above them (Am, F#aug) come from the loop, which helps choose notes that fit.</p>
+          </div>
+          <div class="why">Why it matters: building a track is mostly placing and repeating regions like these, so seeing them laid out shows the song's structure at a glance.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.29.31.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.29.31.png" alt="Logic Pro Step Sequencer showing Rim and three hi-hat rows" width="1554" height="436"></button>
+        <figcaption>
+          <div class="cap-title">3. Programming hi-hats in the Step Sequencer</div>
+          <div class="cap-body">
+            <p>The <b>Step Sequencer</b> is another way to write the same MIDI: one row per drum and 16 steps across, with each step a sixteenth note, so the row is exactly one bar in 4/4. Clicking a square turns that hit on.</p>
+            <ul>
+              <li><b>Hi-Hat Closed</b> plays steps 1, 3, 4, 7, 8, 11, 13 and 14. The pairs of hits make the hats feel rolling rather than a plain steady tick.</li>
+              <li><b>Hi-Hat Pedal</b> fills the gaps on steps 5, 9 and 12.</li>
+              <li><b>Hi-Hat Open</b> is only on step 15. The longer, washier sound right at the end of the bar lifts the loop back into beat 1.</li>
+              <li><b>Rim</b> on step 9 marks beat 3 with a sharp click.</li>
+            </ul>
+            <p>The <b>On/Off</b> / <b>Velocity / Value</b> switch at the top changes what you edit. In Velocity mode each step's loudness can be set, which is how drums stop sounding robotic.</p>
+          </div>
+          <div class="why">Why it matters: hip-hop grooves live in the hi-hats, and this shows how small changes (doubled hits, one open hat) change the feel of the loop.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.29.22.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.29.22.png" alt="Logic Pro Library panel browsing synth patches in the Experimental category" width="367" height="879"></button>
+        <figcaption>
+          <div class="cap-title">4. Finding sounds in the Library</div>
+          <div class="cap-body">
+            <p>The <b>Library</b> is Logic Pro's sound browser. Patches are sorted by type (Bass, Brass, Lead, Pad, Percussion, Strings and so on), and choosing one loads a ready-made instrument onto the selected track. Here I'm in the <b>Experimental</b> category, which is full of effect-style sounds such as "Laser Brain", "Glitching Machine" and "Robot Talk", and <b>Velocity Shifter</b> is loaded. The Revert and Save buttons at the bottom let me undo changes to a patch or save my own edited version.</p>
+          </div>
+          <div class="why">Why it matters: part of production is auditioning lots of sounds quickly and picking the one that fits the mood, before any tweaking starts.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.29.44.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.29.44.png" alt="Logic Pro Musical Typing window mapping the computer keyboard to piano keys" width="706" height="315"></button>
+        <figcaption>
+          <div class="cap-title">5. Musical Typing: the laptop keyboard as a piano</div>
+          <div class="cap-body">
+            <p>Without a MIDI keyboard, <b>Musical Typing</b> turns the computer keys into a piano so I can play and record parts live.</p>
+            <ul>
+              <li><b>A S D F G H J K L ; '</b> are the white keys, and <b>W E T Y U O P</b> are the black keys above them.</li>
+              <li><b>Z / X</b> move down or up an octave (currently C2), and <b>C / V</b> lower or raise the velocity (currently 127, the maximum).</li>
+              <li><b>1 / 2</b> bend the pitch, <b>3–8</b> set the modulation amount, and <b>Tab</b> is the sustain pedal.</li>
+            </ul>
+          </div>
+          <div class="why">Why it matters: it means ideas can be played in and recorded on any laptop, anywhere.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.30.48.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-07%20at%2015.30.48.png" alt="Channel strips for the Rock Legend track and Stereo Out" width="237" height="872"></button>
+        <figcaption>
+          <div class="cap-title">6. The channel strip: following the signal path</div>
+          <div class="cap-body">
+            <p>A <b>channel strip</b> shows, top to bottom, the path a track's sound travels through. For <b>Rock Legend</b>:</p>
+            <ul>
+              <li><b>MIDI FX</b> (a velocity effect) changes the notes before they reach the instrument.</li>
+              <li><b>RetroSyn</b> is the synthesizer that actually makes the sound.</li>
+              <li><b>Audio FX</b>: <b>Channel EQ</b> shapes the tone (cutting or boosting frequencies), then <b>Tape Delay</b> adds warm, fading echoes.</li>
+              <li><b>Bus 8</b> is a send, which copies some of the sound to a shared effects channel, and <b>Stereo Out</b> is where everything is mixed together.</li>
+            </ul>
+            <p>The <b>Stereo Out</b> strip on the right is the master. It is peaking at <b>−12.9 dB</b>, which leaves safe headroom below 0 dB, where the sound would clip and distort.</p>
+          </div>
+          <div class="why">Why it matters: knowing the order sound flows through (notes, then instrument, then effects, then master) is the basis of mixing.</div>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- ===================== Session 2 ===================== -->
+    <div class="session">
+      <div class="session-head"><h3>Session 2 — Synths &amp; Sound Design</h3><span class="when">14 September · 120 BPM · 4/4</span></div>
+      <p>In this session I focused on <b>synthesis</b>: how different kinds of synths make sound, and how layering several of them turns one part into a much bigger sound.</p>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-14%20at%2016.01.42.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-14%20at%2016.01.42.png" alt="Logic Pro project with four synth tracks playing the same Mutant Keys part plus a drum track" width="1915" height="1070"></button>
+        <figcaption>
+          <div class="cap-title">7. Layering: one part, four instruments</div>
+          <div class="cap-body">
+            <p>Tracks 1–4 (<b>Mutant Keys</b>, <b>Anthemic Lead</b>, <b>Classic Electric Piano</b> and <b>Fuzzy Soul Organ</b>) all play the same MIDI region, "Mutant Keys". Each track sends those notes to a different instrument, so the chords come out as four sounds stacked together, which is thicker than any one of them alone. Track 5, <b>Topaz</b>, is a drum machine playing a "Hollywood Foley" pattern underneath.</p>
+            <p>The <b>inspector</b> on the left shows the track's settings: the MIDI channel, <b>Key Limit C-2–G8</b> (the note range the track responds to), <b>Velocity Limit 0–127</b> and transpose. These can split or restrict which notes reach each layer.</p>
+          </div>
+          <div class="why">Why it matters: layering is how producers make chords and leads sound full and wide without writing extra parts.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-14%20at%2016.02.06.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-14%20at%2016.02.06.png" alt="Logic Pro Sculpture synthesizer interface" width="1300" height="828"></button>
+        <figcaption>
+          <div class="cap-title">8. Sculpture: physical-modelling synthesis</div>
+          <div class="cap-body">
+            <p><b>Sculpture</b> (used for Fuzzy Soul Organ) makes sound by <b>simulating a real vibrating string</b> rather than playing a recording or a simple waveform.</p>
+            <ul>
+              <li><b>Objects 1–3</b> are what disturb the string (types like Impulse, Disturb and Bouncing), like a hammer, a bow or something rattling against it.</li>
+              <li>The big <b>Material</b> pad in the middle sets what the string is made of, from Nylon and Wood to Steel and Glass. It changes stiffness and damping, which is why it can sound soft and woody or bright and metallic.</li>
+              <li><b>Pickups A and B</b> set where the vibration is "listened to" along the string, which changes the tone.</li>
+              <li>After that come a <b>waveshaper</b> (adds grit), a <b>filter</b> (Cutoff and Resonance), <b>Body EQ</b> (the resonance of an instrument body), a <b>delay</b>, and at the bottom the <b>LFOs, envelopes and Morph pad</b> that make the sound move over time.</li>
+            </ul>
+          </div>
+          <div class="why">Why it matters: it shows sound design from first principles, building a tone by describing a physical object.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-14%20at%2016.02.26.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-14%20at%2016.02.26.png" alt="Logic Pro ES E synthesizer" width="820" height="394"></button>
+        <figcaption>
+          <div class="cap-title">9. ES E: a classic subtractive synth</div>
+          <div class="cap-body">
+            <p><b>ES E</b> (Mutant Keys) is a simple <b>subtractive</b> synth: start with a bright, buzzy waveform and filter it down.</p>
+            <ul>
+              <li><b>Wave</b> picks the raw waveform, and <b>4 / 8 / 16</b> picks the octave (in organ "feet").</li>
+              <li><b>Vib/PWM</b> and <b>Speed</b> add vibrato or pulse-width movement.</li>
+              <li><b>Cutoff</b> and <b>Resonance</b> are the filter: cutoff decides how much brightness gets through, and resonance adds a peak at that point.</li>
+              <li><b>Attack</b> and <b>Release</b> shape how each note fades in and out, and <b>Velo Filter / Velo Volume</b> make harder notes brighter and louder.</li>
+              <li><b>Chorus I, Chorus II and Ensemble</b> thicken the sound by detuning copies of it.</li>
+            </ul>
+          </div>
+          <div class="why">Why it matters: cutoff, resonance and attack/release are the same controls found on nearly every synth, so learning them here carries over everywhere.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-14%20at%2016.02.38.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-14%20at%2016.02.38.png" alt="Logic Pro EFM1 FM synthesizer" width="864" height="460"></button>
+        <figcaption>
+          <div class="cap-title">10. EFM1: FM synthesis</div>
+          <div class="cap-body">
+            <p><b>EFM1</b> (Anthemic Lead) uses <b>FM (frequency modulation) synthesis</b>: one oscillator, the <b>Modulator</b>, wobbles the pitch of another, the <b>Carrier</b>, so fast that it creates new overtones instead of vibrato.</p>
+            <ul>
+              <li>The <b>Harmonic</b> knobs set the ratio between the two oscillators, which decides whether the result sounds musical (bells, electric pianos) or clangy.</li>
+              <li>The big <b>FM</b> knob is the FM depth: more depth gives a brighter, more complex tone.</li>
+              <li><b>Modulation Env</b> changes the FM amount over each note, and <b>Volume Env</b> (A-D-S-R) shapes its loudness.</li>
+              <li>Here it's set to <b>Transpose −1 Oct</b> and <b>16 voices</b>, with <b>stereo detune</b> for width.</li>
+            </ul>
+          </div>
+          <div class="why">Why it matters: FM gives the bright, glassy tones heard in a lot of modern hip-hop and R&amp;B leads, and it's a completely different method from filtering.</div>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- ===================== Session 3 ===================== -->
+    <div class="session">
+      <div class="session-head"><h3>Session 3 — Sampling &amp; Drum Machine Designer</h3><span class="when">21 September · 94 BPM · 4/4</span></div>
+      <p>This session combined programmed drums with a <b>sampled vocal</b> — the core idea of hip-hop production — using Logic's <b>Drum Machine Designer</b> kit "No Man's Joint".</p>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-21%20at%2015.51.07.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-21%20at%2015.51.07.png" alt="Drum Machine Designer kit with an effects chain, a vocal audio track and the Step Sequencer" width="1920" height="1080"></button>
+        <figcaption>
+          <div class="cap-title">11. Beat under a vocal sample, with an effects chain</div>
+          <div class="cap-body">
+            <p>Track 1 is the <b>No Man's Joint</b> drum kit (Roland TR-808-style regions, bars 1–13). Track 18 is an audio track holding a vocal stem from <i>Say Say Say</i> (Paul McCartney &amp; Michael Jackson), used to practise building a beat around a sample.</p>
+            <p>The mixer shows the kit's <b>effects chain</b>, in order: <b>Compressor</b> (evens out the volume and makes the drums punchier), <b>Overdrive</b> and <b>Bitcrusher</b> (grit and lo-fi crunch), <b>Pedalboard</b> (guitar-style effects), <b>Enveloper</b> (reshapes the attack and tail of each hit), <b>Stereo Delay</b>, a reverb and <b>Channel EQ</b>. A second strip for the <b>Bell</b> uses <b>Quick Sampler</b> with <b>Phat FX</b> and a compressor, routed to <b>Bus 2</b>.</p>
+            <p>In the Step Sequencer the <b>kick</b> is syncopated (off the main beats), the <b>snare</b> lands once near the end of the bar, and two <b>hi-hat</b> rows split the groove, with Hi-Hat 1 on steps 3, 7, 11 and 15. A <b>Bass</b> row plays pitched 808-style notes that mostly lock with the kick.</p>
+          </div>
+          <div class="why">Why it matters: sampling plus drum programming plus lo-fi processing is exactly how classic hip-hop beats are made.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-21%20at%2015.51.15.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-21%20at%2015.51.15.png" alt="Step Sequencer scrolled to pitched rows: Bass, Guitar, Synth Pads, Vox and Bell" width="1913" height="1073"></button>
+        <figcaption>
+          <div class="cap-title">12. Melodic parts played like drums</div>
+          <div class="cap-body">
+            <p>Scrolling the same Step Sequencer down shows that the kit isn't only drums. Its pads also hold <b>pitched one-shot samples</b>, loaded from the Library's <b>Pitched Samples</b> category on the left: <b>Bass</b>, <b>Electric Guitar</b>, <b>Guitar 1 / 2</b>, <b>Synth Pad 2 / 3</b>, <b>Vox</b> and <b>Bell</b>. They're triggered step by step like drum hits. Vox chops land on steps 5, 9 and 13, and the bell answers on steps 13 and 15.</p>
+          </div>
+          <div class="why">Why it matters: chopping melodic sounds into one-shots and sequencing them rhythmically is a signature hip-hop technique, like MPC-style beatmaking.</div>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- ===================== Session 4 ===================== -->
+    <div class="session">
+      <div class="session-head"><h3>Session 4 — The "Hard Knock" Drum Pattern</h3><span class="when">23 September</span></div>
+      <p>This Logic Pro session uses the same pattern as the <b>drumbeat at the top of this page</b>, which I made in FL Studio: the same kick, rim and snare placements as the interactive grid above.</p>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-23%20at%2009.29.52.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-23%20at%2009.29.52.png" alt="Roland TR-808 Hard Knock pattern in the Step Sequencer" width="1310" height="869"></button>
+        <figcaption>
+          <div class="cap-title">13. Kick, snare and rim: the backbone of the beat</div>
+          <div class="cap-body">
+            <p>A single <b>Hard Knock</b> region (bars 1–5) on a Roland TR-808 track, opened in the Step Sequencer:</p>
+            <ul>
+              <li><b>Kick 1</b> on steps 1, 4, 6, 9 and 13. It isn't just on the beat: the hits on 4 and 6 push against the pulse, which is the <b>syncopated kick</b> hip-hop is known for.</li>
+              <li><b>Snare 1</b> on step 13 (beat 4) is the heavy backbeat.</li>
+              <li><b>Rim</b> on steps 9 and 15 adds a lighter click that fills the space between the kick and snare.</li>
+            </ul>
+            <p>The controls on each row (<b>/16</b> step rate, <b>→</b> playback direction, the <b>dice</b> to randomise and <b>×</b> to clear) let every drum be programmed independently.</p>
+          </div>
+          <div class="why">Why it matters: it's the same groove as my FL Studio drumbeat, shown step by step in Logic Pro, so it connects the audio above to how the pattern is written.</div>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- ===================== Session 5 ===================== -->
+    <div class="session">
+      <div class="session-head"><h3>Session 5 — Arranging a Full Track</h3><span class="when">24 September · 4/4</span></div>
+      <p>The final session moves from loops to a <b>full arrangement</b>: drums, bass, guitar and a synth lead over a chord progression, entering at different points so the track builds.</p>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-24%20at%2011.54.30.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-24%20at%2011.54.30.png" alt="Logic Pro arrangement with Midtown Summer drums, synth lead, acoustic guitar and sub bass" width="1920" height="1080"></button>
+        <figcaption>
+          <div class="cap-title">14. The whole arrangement</div>
+          <div class="cap-body">
+            <p>Five tracks: the <b>Midtown Summer</b> drum kit (chosen from the Library's Electronic Drums list on the left), <b>True Love Synth Lead</b>, <b>Progressive Acoustic 13</b> (acoustic guitar), <b>Seeking Light Vox 02</b> and <b>South City Sub Bass 02</b>. The row above the tracks is the <b>chord track</b> (Am7, Am7/E, Em7, then Fmaj7), which the loops follow so everything stays in key.</p>
+            <p>The Step Sequencer below holds the drum pattern: <b>kick</b> on steps 1, 4, 6, 9 and 13, <b>snare</b> on 13, <b>Hi-Hat 1</b> on 1, 3, 5 and 7 in the first half of the bar, and <b>Hi-Hat 2</b> on 11, 13 and 15 in the second half. Handing the hats from one sound to another mid-bar keeps the loop interesting.</p>
+          </div>
+          <div class="why">Why it matters: it's the step from making a beat to making a song, with several parts working together over a progression.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-24%20at%2011.54.36.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-24%20at%2011.54.36.png" alt="Close-up of the arrangement showing when each part enters and leaves" width="1310" height="435"></button>
+        <figcaption>
+          <div class="cap-title">15. Structure: how the track builds</div>
+          <div class="cap-body">
+            <ul>
+              <li><b>Bars 1–6:</b> only the acoustic guitar and sub bass, a stripped-back intro.</li>
+              <li><b>Bar 7:</b> the drums come in, and the energy lifts.</li>
+              <li><b>Bar 9:</b> the synth lead joins, the full section.</li>
+              <li><b>Bars 11–18:</b> the guitar drops out, leaving room for the lead over the new Fmaj7 chords.</li>
+              <li><b>Bar 19:</b> the guitar returns.</li>
+            </ul>
+          </div>
+          <div class="why">Why it matters: adding and removing parts is how a loop turns into a track with an intro, a build and contrast, without writing new music.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-24%20at%2011.54.55.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-24%20at%2011.54.55.png" alt="Close-up of the Midtown Summer Step Sequencer pattern" width="1309" height="436"></button>
+        <figcaption>
+          <div class="cap-title">16. The drum pattern, close up</div>
+          <div class="cap-body">
+            <p>A closer view of the kit's rows. The colours group the sounds (pink for kicks, orange for snares, cyan for hi-hats, green for melodic rows such as <b>Electric Bass</b> and <b>Electric Guitar</b>), and each square is one sixteenth note. The <b>F2</b> row is a pitched pad, so the same grid can trigger notes as well as drums.</p>
+          </div>
+          <div class="why">Why it matters: it shows the exact rhythm clearly enough to recreate by hand, which is how I studied patterns I liked.</div>
+        </figcaption>
+      </figure>
+
+      <figure class="shot">
+        <button type="button" data-full="More_music_production_screenshots/Screenshot%202026-09-24%20at%2011.55.35.png"><img loading="lazy" src="More_music_production_screenshots/Screenshot%202026-09-24%20at%2011.55.35.png" alt="Audio editor showing the stereo waveform of the True Love Synth Lead" width="1311" height="429"></button>
+        <figcaption>
+          <div class="cap-title">17. Inside an audio region: the waveform</div>
+          <div class="cap-body">
+            <p>The <b>audio track editor</b> for the True Love Synth Lead (bars 9–10). The two lanes are the <b>left and right channels</b> of the stereo recording, and the height of the waveform is its loudness over time: a steady sustained lead with gentle swells. This view is where audio gets trimmed, faded and checked for level. The <b>Smart Tempo</b> tab lets Logic stretch loops recorded at other tempos to match the project.</p>
+          </div>
+          <div class="why">Why it matters: working with audio as well as MIDI is essential, because samples, loops and vocals all arrive as audio.</div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="final-beat">
+    <h2>My Final Track</h2>
+    <p class="intro">My finished hip-hop track, created using the production and arrangement skills shown throughout this diary.</p>
+
+    <div id="beatEmpty" class="beat-empty" style="display:none">The finished track hasn't been uploaded yet.</div>
+    <div id="finalWrap">
+      <div class="audio-row">
+        <div class="player" id="finalPlayer">
+          <button class="play-btn" id="finalPlay" aria-label="Play the final beat">
+            <svg id="finalIcon" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.5v13l11-6.5z"/></svg>
+          </button>
+          <div class="player-track" id="finalTrack"><div class="player-fill" id="finalFill"></div></div>
+          <span class="player-time" id="finalTime">0:00 / 0:00</span>
+        </div>
+        <audio id="finalAudio" src="work/Kyle_TitleTrack.mp3" preload="metadata" style="display:none"></audio>
+        <span class="bpm">98 BPM</span>
+      </div>
+      <p class="beat-meta" id="finalMeta">Kyle_TitleTrack.mp3 · Final track</p>
+    </div>
+
+    <!-- Only the portfolio owner (signed in on the Diamond website) sees and can use this. -->
+    <div id="uploadBox" style="display:none">
+      <div class="drop" id="drop" tabindex="0" role="button" aria-label="Upload the finished beat">
+        <strong>Drop the finished beat here</strong>
+        <small>or click to choose a file — .wav, .mp3, .m4a, .aac, .flac, .ogg or .aiff, up to 100 MB. It replaces the beat above.</small>
+      </div>
+      <input type="file" id="beatFile" accept=".wav,.mp3,.m4a,.aac,.flac,.ogg,.aif,.aiff,audio/*" style="display:none">
+      <div class="upbar" id="upbar"><div></div></div>
+      <div class="upmsg" id="upmsg"></div>
+    </div>
+    <p class="owner-link" id="ownerLink" style="display:none"></p>
+  </section>
+</main>
+
+<footer>&copy; 2026 Kyle Jackson</footer>
+
+<script>
+(function(){
+  try{
+    var audio = document.getElementById('beatAudio');
+    if(!audio) return;
+    var bpm = 98, stepDur = 60/bpm/4, loopLen = stepDur*16;
+    var LOOP_END = loopLen; // one full 16-step bar (~2.45s at 98 BPM) — covers every hit
+    var rowCells = Array.prototype.map.call(document.querySelectorAll('.step-row'), function(r){
+      return r.querySelectorAll('.cell');
+    });
+    var rafId = null, lastStep = -1;
+    var playBtn = document.getElementById('playBtn');
+    var playIcon = document.getElementById('playIcon');
+    var fill = document.getElementById('playerFill');
+    var timeEl = document.getElementById('playerTime');
+    var track = document.getElementById('playerTrack');
+
+    function fmt(s){ s = Math.max(0, s); var m = Math.floor(s/60), r = Math.floor(s%60); return m+':'+(r<10?'0':'')+r; }
+    function clearPlayhead(){
+      rowCells.forEach(function(cells){ cells.forEach(function(c){ c.classList.remove('playhead'); }); });
+      lastStep = -1;
+    }
+    function setIcon(playing){
+      playIcon.innerHTML = playing
+        ? '<rect x="2" y="1.5" width="4" height="13"/><rect x="10" y="1.5" width="4" height="13"/>'
+        : '<path d="M3 1.5v13l11-6.5z"/>';
+    }
+    function render(){
+      var t = Math.min(audio.currentTime, LOOP_END);
+      fill.style.width = (t / LOOP_END * 100) + '%';
+      timeEl.textContent = fmt(t) + ' / ' + fmt(LOOP_END);
+    }
+    function tick(){
+      if(audio.currentTime >= LOOP_END - 0.03){ audio.currentTime = 0; }
+      render();
+      var step = Math.floor((audio.currentTime % loopLen) / stepDur) % 16;
+      if(step !== lastStep){
+        lastStep = step;
+        rowCells.forEach(function(cells){
+          cells.forEach(function(c,i){ c.classList.toggle('playhead', i === step); });
+        });
+      }
+      rafId = requestAnimationFrame(tick);
+    }
+    playBtn.addEventListener('click', function(){
+      if(audio.paused){ audio.play(); } else { audio.pause(); }
+    });
+    track.addEventListener('click', function(e){
+      var r = track.getBoundingClientRect();
+      var pct = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+      audio.currentTime = pct * LOOP_END;
+      render();
+    });
+    audio.addEventListener('play', function(){ setIcon(true); rafId = requestAnimationFrame(tick); });
+    audio.addEventListener('pause', function(){ setIcon(false); if(rafId) cancelAnimationFrame(rafId); clearPlayhead(); render(); });
+    audio.addEventListener('ended', function(){ audio.currentTime = 0; audio.play(); });
+    render();
+  }catch(e){}
+})();
+</script>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot, full size">
+  <button class="close" id="lbClose" aria-label="Close">&times;</button>
+  <img id="lbImg" alt="">
+</div>
+
+<script>
+/* Final beat: plays the latest upload; the drop box shows only for the portfolio owner's website login. */
+(function(){
+  var API = '/collegeportfolio/api/';
+  var audio = document.getElementById('finalAudio');
+  var wrap = document.getElementById('finalWrap'), empty = document.getElementById('beatEmpty');
+  var playBtn = document.getElementById('finalPlay'), icon = document.getElementById('finalIcon');
+  var fill = document.getElementById('finalFill'), timeEl = document.getElementById('finalTime'), track = document.getElementById('finalTrack');
+  var meta = document.getElementById('finalMeta');
+  function fmt(s){ s = Math.max(0, s || 0); var m = Math.floor(s / 60), r = Math.floor(s % 60); return m + ':' + (r < 10 ? '0' : '') + r; }
+  function size(b){ return b > 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.round(b / 1024) + ' KB'; }
+  function setIcon(p){ icon.innerHTML = p ? '<rect x="2" y="1.5" width="4" height="13"/><rect x="10" y="1.5" width="4" height="13"/>' : '<path d="M3 1.5v13l11-6.5z"/>'; }
+  function render(){ var d = audio.duration || 0; fill.style.width = (d ? audio.currentTime / d * 100 : 0) + '%'; timeEl.textContent = fmt(audio.currentTime) + ' / ' + fmt(d); }
+  playBtn.addEventListener('click', function(){ if (audio.paused) audio.play(); else audio.pause(); });
+  track.addEventListener('click', function(e){ var r = track.getBoundingClientRect(); if (audio.duration) audio.currentTime = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * audio.duration; render(); });
+  audio.addEventListener('play', function(){ setIcon(true); });
+  audio.addEventListener('pause', function(){ setIcon(false); });
+  audio.addEventListener('ended', function(){ setIcon(false); audio.currentTime = 0; render(); });
+  audio.addEventListener('timeupdate', render); audio.addEventListener('loadedmetadata', render);
+
+  function showBeat(b){
+    if (!b || !b.exists) { wrap.style.display = 'none'; empty.style.display = ''; return; }
+    empty.style.display = 'none'; wrap.style.display = '';
+    if (audio.getAttribute('src') !== b.url) { audio.pause(); audio.src = b.url; audio.load(); }
+    var when = new Date(b.uploadedAt);
+    meta.textContent = b.name + ' · ' + size(b.size) + ' · uploaded ' + when.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+  }
+  function loadBeat(){ fetch(API + 'beat', { cache: 'no-store' }).then(function(r){ return r.json(); }).then(showBeat).catch(function(){}); }
+
+  // Owner check: the Diamond website login (same site, so its cookie comes along). Everyone else just listens.
+  var box = document.getElementById('uploadBox'), link = document.getElementById('ownerLink');
+  fetch(API + 'me', { cache: 'no-store', credentials: 'same-origin' }).then(function(r){ return r.json(); }).then(function(me){
+    if (me.owner) { box.style.display = ''; return; }
+    link.style.display = '';
+    link.innerHTML = me.signedIn ? 'Signed in as @' + String(me.username || '').replace(/[<>&"]/g, '') + ' — only the portfolio owner can upload the beat.'
+                                 : 'Portfolio owner? <a href="/login">Sign in</a> to upload the finished beat.';
+  }).catch(function(){});
+
+  var drop = document.getElementById('drop'), input = document.getElementById('beatFile');
+  var bar = document.getElementById('upbar'), barFill = bar.firstElementChild, msg = document.getElementById('upmsg');
+  var OK_EXT = /\.(wav|mp3|m4a|aac|flac|ogg|aif|aiff)$/i, busy = false;
+  function say(t, cls){ msg.textContent = t; msg.className = 'upmsg' + (cls ? ' ' + cls : ''); }
+  function upload(file){
+    if (busy || !file) return;
+    if (!OK_EXT.test(file.name)) { say('That isn’t an audio file this page accepts (.wav, .mp3, .m4a, .aac, .flac, .ogg, .aiff).', 'err'); return; }
+    if (file.size > 100 * 1024 * 1024) { say('That file is over 100 MB.', 'err'); return; }
+    busy = true; drop.classList.add('busy'); bar.style.display = 'block'; barFill.style.width = '0%'; say('Uploading ' + file.name + '…');
+    var fd = new FormData(); fd.append('file', file, file.name);
+    var x = new XMLHttpRequest(); x.open('POST', API + 'beat'); x.withCredentials = true;
+    x.upload.onprogress = function(e){ if (e.lengthComputable) barFill.style.width = (e.loaded / e.total * 100) + '%'; };
+    x.onload = function(){
+      busy = false; drop.classList.remove('busy');
+      var res = {}; try { res = JSON.parse(x.responseText); } catch (e) {}
+      if (x.status === 200 && res.ok) { barFill.style.width = '100%'; say('Saved — your beat is live on the portfolio.', 'ok'); loadBeat(); }
+      else { bar.style.display = 'none'; say(res.error || ('Upload failed (' + x.status + ').'), 'err'); }
+    };
+    x.onerror = function(){ busy = false; drop.classList.remove('busy'); bar.style.display = 'none'; say('Upload failed — check your connection and try again.', 'err'); };
+    x.send(fd);
+  }
+  drop.addEventListener('click', function(){ if (!busy) input.click(); });
+  drop.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); input.click(); } });
+  input.addEventListener('change', function(){ upload(input.files[0]); input.value = ''; });
+  ['dragenter', 'dragover'].forEach(function(t){ drop.addEventListener(t, function(e){ e.preventDefault(); drop.classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function(t){ drop.addEventListener(t, function(e){ e.preventDefault(); drop.classList.remove('over'); }); });
+  drop.addEventListener('drop', function(e){ var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; upload(f); });
+})();
+
+/* Screenshot viewer */
+(function(){
+  var lb = document.getElementById('lightbox'), img = document.getElementById('lbImg');
+  function close(){ lb.classList.remove('open'); img.removeAttribute('src'); }
+  Array.prototype.forEach.call(document.querySelectorAll('.shot button[data-full]'), function(b){
+    b.addEventListener('click', function(){ img.src = b.getAttribute('data-full'); img.alt = (b.querySelector('img') || {}).alt || ''; lb.classList.add('open'); });
+  });
+  lb.addEventListener('click', close);
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+})();
+</script>
+
+<script src="/playlist.js?v=6"></script>
+<script src="/player.js?v=9"></script>
+<script src="/nav.js?v=3"></script>
+</body>
+</html>

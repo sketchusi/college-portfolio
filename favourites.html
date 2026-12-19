@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Favourite music | Kyle Jackson</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261119g">
+<script src="/settings.js?v=2"></script>
+</head>
+<body data-player="favourites">
+<header class="topbar">
+  <div class="brand" style="display:flex;align-items:center;gap:12px">
+    <a href="/settings" class="cog" aria-label="Settings" title="Settings" style="display:flex;align-items:center;color:#f2e4cc;line-height:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg></a>
+    <a href="/" class="wordmark"><span>Kyle Jackson</span></a>
+  </div>
+  <nav class="nav">
+    <a href="/">Home</a>
+    <a href="/project-1/">Project 1</a>
+    <a href="/project-2/">Project 2</a>
+    <a href="/favourites" class="current" aria-current="page">Favourites</a>
+  </nav>
+</header>
+
+<div class="page-head">
+  <div class="page-head-inner">
+    <span class="hero-eyebrow">Favourite music</span>
+    <h1>Records I love</h1>
+    <p>Use the arrows to change record. The record spins while its song plays.</p>
+  </div>
+</div>
+
+<main class="wide">
+  <div class="fav-stage">
+    <button type="button" class="fav-arrow" data-fav="prev" aria-label="Previous record"><svg viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 1.6-1.6L11.2 12l5.8-5.8z"/></svg></button>
+    <div class="fav-slides">
+      <article class="fav" data-slug="i-just-cant-stop-loving-you" data-track="fav-bad" data-src="/Favourite/songs/michael-jackson-i-just-cant-stop-loving-you.mp3">
+        <img class="vinyl" src="/Favourite/Images/BadVinyl-disc.png" alt="Red vinyl of Michael Jackson, Bad" loading="lazy">
+        <h3>I Just Can&rsquo;t Stop Loving You</h3>
+        <div class="by">Michael Jackson &amp; Siedah Garrett</div>
+        <div class="meta">From the album <i>Bad</i> &middot; Epic Records &middot; 1987</div>
+        <p class="desc">&ldquo;I Just Can&rsquo;t Stop Loving You&rdquo; was the first single from Michael Jackson&rsquo;s album <i>Bad</i>, released on 20 July 1987. Jackson wrote it, and he co-produced it with Quincy Jones. Siedah Garrett sings the duet with him. It was the first of five US number one singles from the album. The red vinyl shown here is a 12-inch release of the album&rsquo;s title song, &ldquo;Bad&rdquo;.</p>
+      </article>
+
+      <article class="fav" data-slug="lift-off" data-track="fav-throne" data-src="/Favourite/songs/jay-z-kanye-west-lift-off.mp3">
+        <img class="vinyl" src="/Favourite/Images/WatchTheThroneVinyl-disc.png" alt="Watch the Throne picture disc" loading="lazy">
+        <h3>Lift Off</h3>
+        <div class="by">Jay-Z &amp; Kanye West</div>
+        <div class="meta">From the album <i>Watch the Throne</i> &middot; Roc-A-Fella, Def Jam, Roc Nation &middot; 2011</div>
+        <p class="desc">&ldquo;Lift Off&rdquo; is a song from <i>Watch the Throne</i>, the first collaborative album by Jay-Z and Kanye West, released in August 2011. Beyonc&eacute; sings on the chorus. Kanye West produced it with Jeff Bhasker and Mike Dean, among others. The picture disc shown here is the double-LP release of the album, which came out in January 2012 with its artwork printed into the vinyl.</p>
+      </article>
+
+      <article class="fav" data-slug="jigsaw-falling-into-place" data-track="fav-rainbows" data-src="/Favourite/songs/radiohead-jigsaw-falling-into-place.mp3">
+        <img class="vinyl" src="/Favourite/Images/InRainbowsVinyl-disc.png" alt="In Rainbows vinyl" loading="lazy">
+        <h3>Jigsaw Falling Into Place</h3>
+        <div class="by">Radiohead</div>
+        <div class="meta">From the album <i>In Rainbows</i> &middot; 2007</div>
+        <p class="desc">&ldquo;Jigsaw Falling Into Place&rdquo; was released on 14 January 2008 on XL Recordings as the first single from Radiohead&rsquo;s seventh album, <i>In Rainbows</i>. The band wrote it, and Nigel Godrich produced it. It reached number 30 on the UK singles chart. In its video, directed by Garth Jennings and Adam Buxton, the band play in their studio with cameras fixed to bicycle helmets. <i>In Rainbows</i> itself was self-released in October 2007 as a download where fans chose their own price.</p>
+      </article>
+    </div>
+    <button type="button" class="fav-arrow" data-fav="next" aria-label="Next record"><svg viewBox="0 0 24 24"><path d="M8.6 4.6 7 6.2 12.8 12 7 17.8l1.6 1.6L16 12z"/></svg></button>
+  </div>
+
+  <div class="fav-dots" role="group" aria-label="Choose a record">
+    <button type="button" data-fav="dot:0" aria-label="I Just Can't Stop Loving You"></button>
+    <button type="button" data-fav="dot:1" aria-label="Lift Off"></button>
+    <button type="button" data-fav="dot:2" aria-label="Jigsaw Falling Into Place"></button>
+  </div>
+
+  <div class="fav-controls">
+    <div class="fav-progress"><span class="fav-time-a">0:00</span><div class="fav-bar"><div class="fav-fill"></div></div><span class="fav-time-b">0:00</span></div>
+    <div class="fav-buttons">
+      <button type="button" data-fav="prev" aria-label="Back a song"><svg viewBox="0 0 16 16"><path d="M14 2l-9 6 9 6z"/><rect x="1.5" y="2" width="2.5" height="12"/></svg></button>
+      <button type="button" data-fav="rew" aria-label="Rewind 10 seconds"><svg viewBox="0 0 16 16"><path d="M8 2L1 8l7 6z"/><path d="M15 2L8 8l7 6z"/></svg></button>
+      <button type="button" class="fav-main" data-fav="play" aria-label="Play">
+        <svg class="ico-play" viewBox="0 0 16 16"><path d="M4 1.5v13l11-6.5z"/></svg>
+        <svg class="ico-pause" viewBox="0 0 16 16"><rect x="2.5" y="1.5" width="4" height="13"/><rect x="9.5" y="1.5" width="4" height="13"/></svg>
+      </button>
+      <button type="button" data-fav="ff" aria-label="Fast forward 10 seconds"><svg viewBox="0 0 16 16"><path d="M1 2l7 6-7 6z"/><path d="M8 2l7 6-7 6z"/></svg></button>
+      <button type="button" data-fav="next" aria-label="Skip to the next song"><svg viewBox="0 0 16 16"><path d="M2 2l9 6-9 6z"/><rect x="12" y="2" width="2.5" height="12"/></svg></button>
+    </div>
+    <div class="fav-status" role="status"></div>
+  </div>
+</main>
+
+<footer>&copy; 2026 Kyle Jackson</footer>
+
+<script src="/playlist.js?v=6"></script>
+<script src="/player.js?v=9"></script>
+<script src="/nav.js?v=3"></script>
+<script src="/favourites.js?v=3"></script>
+</body>
+</html>

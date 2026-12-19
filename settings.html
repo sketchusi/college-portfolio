@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Settings | Kyle Jackson</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261119g">
+<script src="/settings.js?v=2"></script>
+</head>
+<body data-player="home">
+
+<header class="topbar">
+  <div class="brand" style="display:flex;align-items:center;gap:12px">
+    <a href="/settings" class="cog" aria-label="Settings" title="Settings" style="display:flex;align-items:center;color:#f2e4cc;line-height:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg></a>
+    <a href="/" class="wordmark"><span>Kyle Jackson</span></a>
+  </div>
+  <nav class="nav">
+    <a href="/">Home</a>
+    <a href="/settings" class="current" aria-current="page">Settings</a>
+  </nav>
+</header>
+
+<div class="page-head">
+  <div class="page-head-inner">
+    <span class="hero-eyebrow">Settings</span>
+    <h1>Settings</h1>
+    <p>Change how this site looks and behaves. Your choices are saved in this browser only, and they apply to every page.</p>
+  </div>
+</div>
+
+<main class="wide">
+  <section id="settings">
+    <div class="setting">
+      <h3>Theme</h3>
+      <p class="hint">Light, dark, or match what your device is set to.</p>
+      <div class="choices" data-key="theme">
+        <button type="button" data-value="light">Light</button>
+        <button type="button" data-value="dark">Dark</button>
+        <button type="button" data-value="auto">Match my device</button>
+      </div>
+    </div>
+
+    <div class="setting">
+      <h3>High contrast</h3>
+      <p class="hint">Stronger text and line colours so everything is easier to see.</p>
+      <div class="choices" data-key="contrast">
+        <button type="button" data-value="off">Off</button>
+        <button type="button" data-value="on">On</button>
+      </div>
+    </div>
+
+    <div class="setting">
+      <h3>Text size</h3>
+      <p class="hint">Make the text on every page smaller or larger.</p>
+      <div class="choices" data-key="size">
+        <button type="button" data-value="90">Small</button>
+        <button type="button" data-value="100">Default</button>
+        <button type="button" data-value="115">Large</button>
+        <button type="button" data-value="130">Extra large</button>
+      </div>
+    </div>
+
+    <div class="setting">
+      <h3>Font</h3>
+      <p class="hint">An easy-to-read font that is clearer to read for many people.</p>
+      <div class="choices" data-key="font">
+        <button type="button" data-value="default">Default</button>
+        <button type="button" data-value="readable">Easy to read</button>
+      </div>
+    </div>
+
+    <div class="setting">
+      <h3>Line spacing</h3>
+      <p class="hint">The space between lines of text.</p>
+      <div class="choices" data-key="spacing">
+        <button type="button" data-value="compact">Tight</button>
+        <button type="button" data-value="default">Default</button>
+        <button type="button" data-value="roomy">Roomy</button>
+      </div>
+    </div>
+
+    <div class="setting">
+      <h3>Animation</h3>
+      <p class="hint">Turn off the spinning records, the moving waveform and smooth scrolling.</p>
+      <div class="choices" data-key="motion">
+        <button type="button" data-value="on">On</button>
+        <button type="button" data-value="off">Off</button>
+      </div>
+    </div>
+
+    <div class="setting">
+      <h3>Links</h3>
+      <p class="hint">Underline every link so they are easier to spot.</p>
+      <div class="choices" data-key="links">
+        <button type="button" data-value="default">Default</button>
+        <button type="button" data-value="underline">Underlined</button>
+      </div>
+    </div>
+
+    <div class="setting">
+      <h3>Music player</h3>
+      <p class="hint">Show the music player on every page. Changes apply the next time a page loads.</p>
+      <div class="choices" data-key="player">
+        <button type="button" data-value="on">On</button>
+        <button type="button" data-value="off">Off</button>
+      </div>
+    </div>
+
+    <div class="setting">
+      <h3>Music player side</h3>
+      <p class="hint">Which side of the screen the music player sits on.</p>
+      <div class="choices" data-key="pos">
+        <button type="button" data-value="right">Right</button>
+        <button type="button" data-value="left">Left</button>
+      </div>
+    </div>
+
+    <div class="setting">
+      <h3>Music volume</h3>
+      <p class="hint">How loud the music plays.</p>
+      <div class="vol-row"><input type="range" id="volume" min="0" max="100" value="80" aria-label="Music volume"><output id="volumeOut">80%</output></div>
+    </div>
+
+    <div class="setting">
+      <button type="button" class="reset" id="reset">Reset all settings</button>
+      <p class="note" id="saved" role="status"></p>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; 2026 Kyle Jackson</footer>
+
+<script>
+(function(){
+  var K=window.KJSettings; if(!K) return;
+  var state=K.load();
+  var saved=document.getElementById('saved');
+  function show(){
+    document.querySelectorAll('.choices').forEach(function(g){
+      var key=g.getAttribute('data-key');
+      g.querySelectorAll('button').forEach(function(b){
+        b.setAttribute('aria-pressed', String(state[key])===b.getAttribute('data-value') ? 'true' : 'false');
+      });
+    });
+  }
+  document.querySelectorAll('.choices button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var key=b.parentNode.getAttribute('data-key'), v=b.getAttribute('data-value');
+      state[key]= key==='size' ? Number(v) : v;
+      K.save(state); K.apply(state); show(); saved.textContent='Saved.';
+    });
+  });
+  var vol=document.getElementById('volume'), out=document.getElementById('volumeOut');
+  function readVol(){ var v=0.8; try { var x=parseFloat(localStorage.getItem('kj-volume')); if(!isNaN(x)) v=x; } catch(e){} vol.value=Math.round(v*100); out.textContent=vol.value+'%'; }
+  vol.addEventListener('input',function(){
+    out.textContent=vol.value+'%';
+    if(window.KJPlayer && window.KJPlayer.setVolume) window.KJPlayer.setVolume(vol.value/100);
+    else { try { localStorage.setItem('kj-volume',String(vol.value/100)); } catch(e){} }
+    saved.textContent='Saved.';
+  });
+  document.getElementById('reset').addEventListener('click',function(){
+    state={}; Object.keys(K.defaults).forEach(function(k){ state[k]=K.defaults[k]; });
+    K.save(state); K.apply(state); show();
+    if(window.KJPlayer && window.KJPlayer.setVolume) window.KJPlayer.setVolume(0.8);
+    readVol(); saved.textContent='Settings reset.';
+  });
+  show(); readVol();
+})();
+</script>
+
+<script src="/playlist.js?v=6"></script>
+<script src="/player.js?v=9"></script>
+<script src="/nav.js?v=3"></script>
+</body>
+</html>
